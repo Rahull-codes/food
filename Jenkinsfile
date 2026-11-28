@@ -13,9 +13,9 @@ pipeline{
     stages{
 
         stage('Clone Source'){
-            steps{
+            steps {
                 git branch: 'main',
-                url='https://github.com/Rahull-codes/food.git'
+                url: 'https://github.com/Rahull-codes/food'
             }
         }
 
