@@ -1,14 +1,14 @@
 services:
   db:
-    build: db
-    image: mern-db
+    build: ./db
+    image: raahhull/mern-db
     container_name: mern-db-c
     environment:
       MYSQL_ROOT_PASSWORD: sunbeam
 
   api:
-    build: Backend
-    image: mern-be
+    build: ./backend
+    image: raahhull/mern-be
     container_name: mern-be-c
     environment:
       DB_HOST: mern-db-c
@@ -18,8 +18,8 @@ services:
       - 3000:3000
 
   ui:
-    build: Frontend
-    image: mern-fe
+    build: ./frontend
+    image: raahhull/mern-fe
     container_name: mern-fe-c
     depends_on:
       - api
