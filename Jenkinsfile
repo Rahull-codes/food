@@ -7,7 +7,7 @@ pipeline{
     }
 
     environment {
-        COMPOSE_FILE : "compose.yaml"
+        COMPOSE_FILE = "compose.yaml"
     }
 
     stages{
